@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/readme-assets/banner.svg" width="100%" alt="ETHICAL / PARADOX — Software · AI · Data Science">
+<img src="docs/readme-assets/banner.svg" width="100%" alt="TAHER SAIFEE — Software · AI · Data Science">
 
-# ETHICAL / PARADOX
+# Taher Saifee
 
 **Software · AI · Data Science**
 
